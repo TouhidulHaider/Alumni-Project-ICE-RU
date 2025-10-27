@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "es2024",
+    "lib": ["es2024"],
+    "module": "node16",
+    "moduleResolution": "node16",
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": [
+    "src/**/*",
+    "../advanced_backend/database.ts",
+    "../advanced_backend/enhancedErrorHandler.ts",
+    "../advanced_backend/advancedSecurity.ts"
+, "../advanced_backend/tests", "../advanced_backend/services", "../advanced_backend/cache.ts", "../advanced_backend/responseHandler.ts"  ],
+  "exclude": ["node_modules", "dist"]
+}
